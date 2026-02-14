@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comme chez toi — Kits d’installation pour étudiants</title>
+  <meta name="description" content="Kits d’installation (literie, salle de bain, cuisine, nettoyage) livrés avant votre arrivée. Pour stages, échanges et séjours courts." />
+  <meta name="theme-color" content="#0B1220" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Retour en haut">
+        <img src="assets/logo.png" alt="Logo Comme chez toi" class="brand__logo" />
+        <span class="brand__name">Comme chez toi</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#packs">Packs</a>
+        <a href="#kits">Kits</a>
+        <a href="#options">Options</a>
+        <a href="#process">Comment ça marche</a>
+        <a href="#partenariats">Partenariats</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn--small" href="#contact">Demander un devis</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="kicker">Installation express • Étudiants internationaux</p>
+          <h1>Arrivez, posez vos valises. Le reste est déjà prêt.</h1>
+          <p class="lead">
+            Literie, linge de bain, cuisine, nettoyage… livrés et installés avant votre arrivée.
+            Idéal pour un stage, un échange ou un séjour de quelques mois.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#packs">Voir les packs</a>
+            <a class="btn btn--ghost" href="#contact">Obtenir un devis</a>
+          </div>
+
+          <div class="trust">
+            <div class="trust__item">
+              <strong>Livraison</strong>
+              <span>en résidence / appartement</span>
+            </div>
+            <div class="trust__item">
+              <strong>Installation</strong>
+              <span>avant votre arrivée</span>
+            </div>
+            <div class="trust__item">
+              <strong>Flexible</strong>
+              <span>options au mois</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card" aria-label="Résumé">
+          <div class="card">
+            <div class="card__top">
+              <span class="pill">3 packs</span>
+              <span class="pill pill--muted">options</span>
+              <span class="pill pill--muted">flyer d’arrivée</span>
+            </div>
+            <div class="card__body">
+              <h3>Comme chez toi</h3>
+              <p>
+                Un service pensé pour les étudiants qui arrivent seuls, pour peu de temps, et veulent
+                éviter la logistique (courses, vaisselle, literie, ménages).
+              </p>
+              <ul class="checklist">
+                <li>ménage avant arrivée</li>
+                <li>kit installé sur place</li>
+                <li>numéros utiles + plan de quartier</li>
+              </ul>
+              <a class="link" href="#process">Voir le fonctionnement →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__bg" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="packs">
+      <div class="container">
+        <div class="section__head">
+          <h2>Nos packs</h2>
+          <p>Choisissez selon votre niveau d’autonomie à l’arrivée.</p>
+        </div>
+
+        <div class="grid3">
+          <article class="panel">
+            <div class="panel__head">
+              <h3>Pack 1 — Essentiel</h3>
+              <div class="price">85 €</div>
+            </div>
+            <p>Linge de lit + linge de salle de bain, installation incluse.</p>
+            <ul class="bullets">
+              <li>Ménage avant arrivée</li>
+              <li>État des lieux (si besoin)</li>
+              <li>Produits ménagers</li>
+              <li>Abonnement eau/électricité si hors charges</li>
+            </ul>
+            <a class="btn btn--ghost btn--full" href="#contact" data-pack="Pack 1 — Essentiel">Choisir ce pack</a>
+          </article>
+
+          <article class="panel panel--featured" aria-label="Pack recommandé">
+            <div class="badge">Recommandé</div>
+            <div class="panel__head">
+              <h3>Pack 2 — Confort</h3>
+              <div class="price">110 €</div>
+            </div>
+            <p>Pack 1 + le nécessaire de cuisine/vaisselle de base.</p>
+            <ul class="bullets">
+              <li>Planche, couteau d’office</li>
+              <li>Assiettes, bols, verres</li>
+              <li>Ménagère (24 pièces)</li>
+              <li>Torchons + produits</li>
+            </ul>
+            <a class="btn btn--full" href="#contact" data-pack="Pack 2 — Confort">Choisir ce pack</a>
+          </article>
+
+          <article class="panel">
+            <div class="panel__head">
+              <h3>Pack Premium</h3>
+              <div class="price">180 €</div>
+            </div>
+            <p>Pack 1 + Pack 2 + services premium pour une arrivée “zéro effort”.</p>
+            <ul class="bullets">
+              <li>Nourriture de base</li>
+              <li>Ticket métro</li>
+              <li>Aide pour porter cartons/valises</li>
+            </ul>
+            <a class="btn btn--ghost btn--full" href="#contact" data-pack="Pack Premium">Choisir ce pack</a>
+          </article>
+        </div>
+
+        <div class="note">
+          <strong>Remarque :</strong> les prix ci-dessus reprennent la tarification fournie (ménage, état des lieux, linge, produits).
+          Les options au mois se choisissent séparément.
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="kits">
+      <div class="container">
+        <div class="section__head">
+          <h2>Contenu des kits</h2>
+          <p>Exemples détaillés des éléments proposés (adaptables selon besoin).</p>
+        </div>
+
+        <div class="grid2">
+          <article class="panel">
+            <h3>Kit Literie</h3>
+            <ul class="bullets">
+              <li>Couette (≈ 10,5 tog) + housse microfibre</li>
+              <li>Oreiller(s) (450 g) anti-allergènes</li>
+              <li>Linge de lit polycoton : housse de couette, drap-housse, taie(s)</li>
+              <li>Protège-matelas matelassé</li>
+              <li>10 cintres en plastique</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3>Kit Salle de bain</h3>
+            <ul class="bullets">
+              <li>Serviettes ultra douces 500 g/m² : gant, serviette, drap de bain</li>
+              <li>Crochet à ventouse (jusqu’à 5 kg)</li>
+              <li>Kit cheveux & corps (formats voyage)</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3>Kit Cuisine</h3>
+            <ul class="bullets">
+              <li>Set casserole inox 20 cm + couvercle, poêle 24 cm antiadhésive</li>
+              <li>Ustensiles : couteau, cuillère, spatule, éplucheur, ouvre-boîte, tire-bouchon, ciseaux, cuillère bois</li>
+              <li>Essentiels : planche, boîtes alimentaires, passoire, torchon</li>
+              <li>Service 2 ou 4 personnes : assiettes, bols, mugs, verres, couverts</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3>Kit Nettoyage</h3>
+            <ul class="bullets">
+              <li>Chiffon multi-usage</li>
+              <li>Liquide vaisselle (50 ml)</li>
+              <li>Sac poubelle</li>
+              <li>Éponge / grattoir</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="options">
+      <div class="container">
+        <div class="section__head">
+          <h2>Options à la location (au mois)</h2>
+          <p>Ajoutez uniquement ce dont vous avez besoin. Tarifs à définir selon disponibilité locale.</p>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Télé</span>
+          <span class="chip">Micro-onde</span>
+          <span class="chip">Machine à café / bouilloire</span>
+          <span class="chip">Aspirateur</span>
+          <span class="chip">Wi‑Fi / carte SIM</span>
+          <span class="chip">Transport aéroport → appartement (partenaire)</span>
+          <span class="chip">Sèche-cheveux</span>
+          <span class="chip">Table + fer à repasser</span>
+          <span class="chip">Ticket métro</span>
+        </div>
+
+        <div class="note">
+          Les prix d’options n’étaient pas fournis. <strong>Je ne peux pas confirmer</strong> de tarifs sans une grille (ou une zone/ville précise).
+          Le formulaire ci-dessous permet de demander un devis personnalisé.
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="process">
+      <div class="container">
+        <div class="section__head">
+          <h2>Comment ça marche</h2>
+          <p>Un parcours simple en 4 étapes.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <strong>1) Vous choisissez</strong>
+            <span>Pack + options (si besoin) et date d’arrivée.</span>
+          </li>
+          <li class="step">
+            <strong>2) On valide</strong>
+            <span>Adresse, accès résidence, état des lieux éventuel.</span>
+          </li>
+          <li class="step">
+            <strong>3) On prépare</strong>
+            <span>Livraison + installation + ménage avant arrivée.</span>
+          </li>
+          <li class="step">
+            <strong>4) Vous arrivez</strong>
+            <span>Flyer d’accueil : numéros utiles, commerces, transports.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="partenariats">
+      <div class="container">
+        <div class="section__head">
+          <h2>Partenariats écoles & programmes</h2>
+          <p>Pour améliorer la visibilité auprès des étudiants internationaux.</p>
+        </div>
+
+        <div class="grid2">
+          <article class="panel">
+            <h3>Pour les écoles / universités</h3>
+            <ul class="bullets">
+              <li>Solution clé en main “arrival support”</li>
+              <li>Offres packagées selon volume</li>
+              <li>Flyer co-brandé (numéros utiles + plans)</li>
+              <li>Point de contact unique</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3>Pour les résidences / agences</h3>
+            <ul class="bullets">
+              <li>Installation standardisée</li>
+              <li>Réduction du stress d’arrivée</li>
+              <li>Options au mois (équipements)</li>
+              <li>Partenariats transport (aéroport)</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn" href="#contact" data-pack="Partenariat école">Proposer un partenariat</a>
+          <a class="btn btn--ghost" href="#contact" data-pack="Partenariat résidence/agence">Résidence / agence</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <h2>FAQ</h2>
+          <p>Questions fréquentes.</p>
+        </div>
+
+        <div class="accordion">
+          <details class="qa">
+            <summary>Dans quelles villes intervenez-vous ?</summary>
+            <p>
+              À renseigner selon votre zone de lancement. Ajoutez ici vos villes couvertes (ex : Lyon, Paris, etc.).
+            </p>
+          </details>
+          <details class="qa">
+            <summary>Combien de temps avant l’arrivée faut-il réserver ?</summary>
+            <p>
+              Recommandation : 3–7 jours avant, selon disponibilité et accès résidence.
+            </p>
+          </details>
+          <details class="qa">
+            <summary>Le pack inclut-il la nourriture ?</summary>
+            <p>
+              La nourriture de base est incluse dans le <strong>Pack Premium</strong> (selon la description fournie).
+            </p>
+          </details>
+          <details class="qa">
+            <summary>Proposez-vous un paiement en ligne ?</summary>
+            <p>
+              Cette version du site est une vitrine + demande de devis. Vous pouvez ajouter un module de paiement (Stripe) dès que votre parcours est finalisé.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2>Demander un devis</h2>
+          <p>Réponse rapide. Indiquez date d’arrivée, adresse et pack souhaité.</p>
+        </div>
+
+        <div class="contact">
+          <form class="form" id="quoteForm" novalidate>
+            <div class="form__row">
+              <label>
+                Nom
+                <input name="name" type="text" autocomplete="name" required minlength="2" />
+                <small class="error" data-error-for="name"></small>
+              </label>
+              <label>
+                Email
+                <input name="email" type="email" autocomplete="email" required />
+                <small class="error" data-error-for="email"></small>
+              </label>
+            </div>
+
+            <div class="form__row">
+              <label>
+                Ville / Résidence
+                <input name="city" type="text" placeholder="Ex : Lyon 7e — Résidence X" required minlength="2" />
+                <small class="error" data-error-for="city"></small>
+              </label>
+              <label>
+                Date d’arrivée
+                <input name="arrival" type="date" required />
+                <small class="error" data-error-for="arrival"></small>
+              </label>
+            </div>
+
+            <label>
+              Pack souhaité
+              <select name="pack" required>
+                <option value="">Sélectionner…</option>
+                <option>Pack 1 — Essentiel (85 €)</option>
+                <option>Pack 2 — Confort (110 €)</option>
+                <option>Pack Premium (180 €)</option>
+                <option>Partenariat école</option>
+                <option>Partenariat résidence/agence</option>
+                <option>Autre / sur mesure</option>
+              </select>
+              <small class="error" data-error-for="pack"></small>
+            </label>
+
+            <fieldset class="fieldset">
+              <legend>Options (au mois)</legend>
+              <div class="checkboxes">
+                <label><input type="checkbox" name="opts" value="Télé" /> Télé</label>
+                <label><input type="checkbox" name="opts" value="Micro-onde" /> Micro-onde</label>
+                <label><input type="checkbox" name="opts" value="Machine café/bouilloire" /> Machine café/bouilloire</label>
+                <label><input type="checkbox" name="opts" value="Aspirateur" /> Aspirateur</label>
+                <label><input type="checkbox" name="opts" value="Wi‑Fi/carte SIM" /> Wi‑Fi / carte SIM</label>
+                <label><input type="checkbox" name="opts" value="Transport aéroport→appart" /> Transport aéroport → appart</label>
+                <label><input type="checkbox" name="opts" value="Sèche-cheveux" /> Sèche-cheveux</label>
+                <label><input type="checkbox" name="opts" value="Fer/table à repasser" /> Fer / table à repasser</label>
+                <label><input type="checkbox" name="opts" value="Ticket métro" /> Ticket métro</label>
+              </div>
+            </fieldset>
+
+            <label>
+              Message / infos d’accès
+              <textarea name="message" rows="5" minlength="10" placeholder="Ex : code d’entrée, étage, créneau d’accès, besoin état des lieux…"></textarea>
+              <small class="error" data-error-for="message"></small>
+            </label>
+
+            <button class="btn" type="submit">Générer l’email de demande</button>
+            <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+
+            <div class="note">
+              <strong>Important :</strong> ce formulaire n’envoie rien côté serveur (site statique). Après validation, il prépare un email (mailto) avec toutes les infos.
+              Pour un envoi automatique, ajoutez un backend (ex : Formspree, Netlify Forms, ou API).
+            </div>
+          </form>
+
+          <aside class="aside">
+            <div class="aside__box">
+              <h3>Contact</h3>
+              <p><strong>Email :</strong> <span class="muted">à renseigner</span></p>
+              <p><strong>Téléphone :</strong> <span class="muted">à renseigner</span></p>
+              <p><strong>Zone :</strong> <span class="muted">à renseigner</span></p>
+            </div>
+
+            <div class="aside__box">
+              <h3>À préparer</h3>
+              <ul class="bullets">
+                <li>Adresse complète</li>
+                <li>Date/heure d’arrivée</li>
+                <li>Accès résidence</li>
+                <li>Pack + options</li>
+              </ul>
+            </div>
+
+            <div class="aside__box">
+              <h3>Flyer d’accueil</h3>
+              <p class="muted">
+                Ajoutez ensuite un PDF à télécharger : numéros utiles, commerces, transports, carte métro, plan de quartier.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <img src="assets/logo.png" class="footer__logo" alt="" />
+        <div>
+          <strong>Comme chez toi</strong>
+          <div class="muted small">
+            Micro-entreprise — mentions légales à compléter (SIRET, adresse, email, etc.).
+          </div>
+        </div>
+      </div>
+      <div class="footer__right">
+        <a href="#top">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
